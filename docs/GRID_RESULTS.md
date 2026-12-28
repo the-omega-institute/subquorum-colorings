@@ -119,6 +119,22 @@ residual compensation analysis.
 [Exact strip-cut proof and per-instance cut certificate](GRID_STRIP_CUT_BOUND.md).
 
 
+## Mixed directions on mixed-parity rectangles
+
+For even side $A$, odd side $B$, let $g(w)=w-2\lfloor w/3\rfloor$,
+$F=(AB+g(A))/2$ and $q=|T|+|M|-F$. Exact strip cuts now give
+$$
+13q\le |M|+2-(A\bmod3),
+$$
+so a coloring exceeding $F$ by $d\ge1$ must have at least
+$13d-2+(A\bmod3)$ edge-containing classes. For $A\equiv2$ modulo 3 the
+weighted coefficient is $12/13$ with no additive offset. Complementary
+larger residue families also give coefficient $19/20$ with an explicit
+side-length-dependent additive term. These estimates do not prove the
+full mixed-parity conjecture.
+
+[Mixed-parity residue proof and exact controls](GRID_MIXED_PARITY_BOUND.md).
+
 ## Exact strips and structural obstructions
 
 For widths 8, 9, 10 and 11, exact transfer certificates establish
