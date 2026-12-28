@@ -308,6 +308,21 @@ for covers admitting any connected degree-three intermediate quotient.
 The structural theorem is written and independent of the finite certificate;
 no new Lean or unrestricted connected-cubic sharpness claim is made.
 
+The [exact extremal cover envelope](docs/HEAWOOD_EXTREMAL_COVER_ENVELOPE.md)
+determines the maximum beta_2 and maximum SF_2 over connected k-sheeted
+Heawood covers for **every k>=2**. Both equal floor(42k/5), except for
+k congruent to 3 modulo 5 when both equal floor(42k/5)-1. At k=1 the
+values remain beta_2=7 and SF_2=8. Five explicit connected covers in
+degrees 2 through 6 attain the residue bounds; a type-preserving edge
+switch joins the saturated five-sheet cover to any constructed witness,
+adding five sheets and 42 selected vertices without losing connectivity.
+The fiber-ceiling and cubic compensation inequalities give the matching
+universal upper bounds. Exact standard-library replay verifies the five
+base certificates and 100 composed connected covers (all k=7 through
+106), and independent mathematical review passes the written argument.
+These maxima are for the Heawood-cover family, not the maximum gap or the
+minimum dissociation number among covers.
+
 The [exact cover-stability criterion](docs/COVER_STABLE_MINIMAL_SELECTIONS.md)
 now removes the global triangle-free restriction: a fixed minimal selection
 is preserved by every graph cover exactly when every selected deletion
