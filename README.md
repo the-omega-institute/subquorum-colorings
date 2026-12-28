@@ -292,6 +292,22 @@ order, as well as elementary abelian covers of rank at least four.
 These covers all satisfy the n/49gap bound. No exact higher-cover SF value
 is assumed, and the matrix-space theorem is attributed to its source.
 
+The [fiber-ceiling theorem](docs/HEAWOOD_FIBER_CEILING.md) proves a strict
+dissociation upper bound for every Heawood cover of degree congruent to
+3 modulo 5, regular or not. An exact base-fiber XOR criterion also exposes
+the possible integer deficit patterns at the ordinary cubic ceiling.
+In particular **SF_2=24 for every three-sheeted cover**, without enumeration.
+The [complete degree-three classification](docs/HEAWOOD_TRIPLE_COVERS.md)
+then gives **beta_2=22,23 or 24 for every connected three-sheeted cover**,
+including nonregular covers. The exact permutation-voltage orbit reduction
+covers 1,099 representatives and 1,678,850 connected normalized words;
+1,846,018,048 point-mask checks and literal maximizing witnesses establish
+the finite values. A separate review reproduces all orbits and witnesses
+and 12 complete representative scans. Pullback now improves the gap bound
+for covers admitting any connected degree-three intermediate quotient.
+The structural theorem is written and independent of the finite certificate;
+no new Lean or unrestricted connected-cubic sharpness claim is made.
+
 The [exact cover-stability criterion](docs/COVER_STABLE_MINIMAL_SELECTIONS.md)
 now removes the global triangle-free restriction: a fixed minimal selection
 is preserved by every graph cover exactly when every selected deletion
