@@ -52,6 +52,38 @@ def verify_residue_caps():
             count += 1
     print("PASS mixed-parity residue caps", count)
 
+def verify_odd_parity_caps():
+    def F(m, n):
+        return max(((m+1)//2)*((2*n+2)//3)+(m//2)*(n//3),
+                   ((n+1)//2)*((2*m+2)//3)+(n//2)*(m//3))
+    def g(w):
+        return w - 2*(w//3)
+    from collections import Counter
+    from itertools import pairwise
+    layouts = {}
+    for n in range(13, 252, 2):
+        parts, seams = [], []
+        for r in range(12):
+            c = [0] + [i for i in range(1, n) if i % 12 == r] + [n]
+            parts.append([b-a for a, b in pairwise(c)])
+            seams.extend(c[1:-1])
+        assert sorted(seams) == list(range(1, n))
+        counts = Counter(w for part in parts for w in part)
+        assert counts == {**{w:2 for w in range(1, 12)}, 12:n-11}
+        layouts[n] = parts
+    count = 0
+    for A, pa in layouts.items():
+        for B, pb in layouts.items():
+            h = max(g(A), g(B))
+            f = F(A, B)
+            ea = sum(sum(F(w, B) for w in part)-f for part in pa)
+            eb = sum(sum(F(A, w) for w in part)-f for part in pb)
+            assert ea == 2*A-8+6*g(B)-6*h
+            assert eb == 2*B-8+6*g(A)-6*h
+            assert ea+eb == 2*(A+B)-16-6*abs(g(A)-g(B))
+            count += 1
+    print("PASS odd-parity residue caps", count)
+
 def main():
     with tempfile.TemporaryDirectory(prefix="width12-") as tmp:
         work = Path(tmp)
@@ -85,4 +117,5 @@ def main():
 
 if __name__ == "__main__":
     verify_residue_caps()
+    verify_odd_parity_caps()
     main()

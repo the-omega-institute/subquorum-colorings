@@ -108,6 +108,45 @@ already applies. These are direct consequences of the established
 mixed-parity restriction and the new width-12 equality, rather than
 a claim of a general mixed-parity solution.
 
+## Odd-by-odd consequences
+
+For odd positive sides A,B with A,B≥13, put h=max(g(A),g(B)),
+F=(AB+h)/2 and q=|T|+|M|−F. Cut along A at every internal seam in each
+of the twelve residue classes modulo 12, and repeat along B. The sum
+of the strip caps for each partition bounds its restriction.
+
+Across the twelve A-partitions, every contiguous interval of width
+12 occurs exactly once (its left endpoint determines its residue,
+including residue zero), for A−11 full-width strips. Each endpoint
+width w=1,…,11 occurs exactly twice, once at each end. All even
+widths contribute a doubled cap correction g(w), and the even
+endpoint widths 2,4,6,8,10 have correction sum 14. Since B≥13 is odd,
+g(B)≥5≥g(w) for each odd endpoint width w≤11; each of the six
+odd endpoint widths contributes g(B). Thus the sum of doubled cap
+corrections is 4(A−11)+28+12g(B). Subtract the global doubled
+correction 12h and divide by two. The total excess of the twelve
+partition caps over 12F is
+
+    E_A = 2A−8+6g(B)−6h.
+
+The swapped count yields E_B=2B−8+6g(A)−6h. Every matching edge is cut
+at most once across all 24 partitions, because each internal seam
+occurs in exactly one residue in its direction. Summation gives the
+exact boundary-corrected estimate
+
+    24q ≤ |M| + 2(A+B)−16−6|g(A)−g(B)|,
+
+equivalently
+
+    |T|+(23/24)|M| ≤ F + (A+B−8−3|g(A)−g(B)|)/12.
+
+If one side is odd and at most 11, the earlier exact strip
+certificates already give equality. This extends the width-12
+corollary to both odd sides; it does not resolve the arbitrary-width
+representative problem. Independent direct floor/ceiling replay
+checked all 14,400 ordered odd rectangles with sides 13,15,…,251
+and all 120 axis seam counts.
+
 ## Reproduce
 
 The deterministic endpoint vectors are regenerated from the existing
