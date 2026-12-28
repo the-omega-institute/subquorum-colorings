@@ -108,6 +108,17 @@ every capacity-one fork, by a promotion or a matching flip.
 
 [Complete residual-geometry and five-sixths proof](GRID_ABSORPTION_PROOF.md).
 
+**Nine-tenths bound via exact strips.** The existing exact even-strip
+certificates of widths 2, 4, 6, 8 and 10 give the stronger universal inequality
+$|T|+(9/10)|M|\le mn/2$. The proof cuts each axis at five disjoint even
+residue classes of seams. Any positive excess of $d$ requires at least
+$10d$ edge-containing color classes. This independent cut argument leaves
+the full coefficient-one question open and does not replace the local
+residual compensation analysis.
+
+[Exact strip-cut proof and per-instance cut certificate](GRID_STRIP_CUT_BOUND.md).
+
+
 ## Exact strips and structural obstructions
 
 For widths 8, 9, 10 and 11, exact transfer certificates establish
@@ -138,7 +149,7 @@ The equality class is also not hereditary.
 ## Next mathematical targets
 
 The general mixed-direction coloring formula remains open. On even-by-even
-rectangles the target is to strengthen 5/6 to 1. The short-path argument
+rectangles the target is to strengthen 9/10 to 1. The short-path argument
 suggests studying how longer leaf paths can be compensated by the surrounding
 slack, which may lie in a different residual component. Odd side lengths
 add boundary terms to this accounting.

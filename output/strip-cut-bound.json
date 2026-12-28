@@ -1,0 +1,113 @@
+{
+  "source_commit": "48728b42d39ab3de5de251c61da5a404ec418a69",
+  "archive": {
+    "status": "passed",
+    "evidence_files": 74,
+    "finite_grids": 336,
+    "vector_translations": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "pinned_formal_sources": "intact"
+  },
+  "widths": [
+    {
+      "status": "passed",
+      "width": 2,
+      "finite_lengths": 30,
+      "certificate": {
+        "width": 2,
+        "start": 2,
+        "period": 2,
+        "doubled_increment": 4,
+        "states": 18
+      },
+      "from_initial_state": true,
+      "independent_check": "PASS width=2 start=2 period=2 doubled_increment=4 states=18",
+      "source_hashes": {
+        "grid_omega.cpp": "2d5eda99a6572efaa70e7311626f807b69506df326eb6066328420b9c77e2af9",
+        "check_omega.cpp": "f790f19d51b3a5e8daa659d0bf43558353b91f6875ed8625530f3505f41706a1"
+      }
+    },
+    {
+      "status": "passed",
+      "width": 4,
+      "finite_lengths": 30,
+      "certificate": {
+        "width": 4,
+        "start": 3,
+        "period": 2,
+        "doubled_increment": 8,
+        "states": 236
+      },
+      "from_initial_state": true,
+      "independent_check": "PASS width=4 start=3 period=2 doubled_increment=8 states=236",
+      "source_hashes": {
+        "grid_omega.cpp": "2d5eda99a6572efaa70e7311626f807b69506df326eb6066328420b9c77e2af9",
+        "check_omega.cpp": "f790f19d51b3a5e8daa659d0bf43558353b91f6875ed8625530f3505f41706a1"
+      }
+    },
+    {
+      "status": "passed",
+      "width": 6,
+      "finite_lengths": 30,
+      "certificate": {
+        "width": 6,
+        "start": 6,
+        "period": 2,
+        "doubled_increment": 12,
+        "states": 3105
+      },
+      "from_initial_state": true,
+      "independent_check": "PASS width=6 start=6 period=2 doubled_increment=12 states=3105",
+      "source_hashes": {
+        "grid_omega.cpp": "2d5eda99a6572efaa70e7311626f807b69506df326eb6066328420b9c77e2af9",
+        "check_omega.cpp": "f790f19d51b3a5e8daa659d0bf43558353b91f6875ed8625530f3505f41706a1"
+      }
+    },
+    {
+      "status": "passed",
+      "width": 8,
+      "finite_lengths": 30,
+      "certificate": {
+        "width": 8,
+        "start": 9,
+        "period": 2,
+        "doubled_increment": 16,
+        "states": 40855
+      },
+      "from_initial_state": true,
+      "independent_check": "PASS width=8 start=9 period=2 doubled_increment=16 states=40855",
+      "source_hashes": {
+        "grid_omega.cpp": "2d5eda99a6572efaa70e7311626f807b69506df326eb6066328420b9c77e2af9",
+        "check_omega.cpp": "f790f19d51b3a5e8daa659d0bf43558353b91f6875ed8625530f3505f41706a1"
+      }
+    },
+    {
+      "status": "passed",
+      "width": 10,
+      "finite_lengths": 30,
+      "certificate": {
+        "width": 10,
+        "start": 12,
+        "period": 2,
+        "doubled_increment": 20,
+        "states": 537561
+      },
+      "from_initial_state": true,
+      "independent_check": "PASS width=10 start=12 period=2 doubled_increment=20 states=537561",
+      "source_hashes": {
+        "grid_omega.cpp": "2d5eda99a6572efaa70e7311626f807b69506df326eb6066328420b9c77e2af9",
+        "check_omega.cpp": "f790f19d51b3a5e8daa659d0bf43558353b91f6875ed8625530f3505f41706a1"
+      }
+    }
+  ],
+  "even_readouts_checked": 75,
+  "coordinate_controls": {
+    "panels": 1200,
+    "strip_restrictions": 25939,
+    "dp_checks": 2400
+  }
+}
