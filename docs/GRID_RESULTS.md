@@ -135,6 +135,22 @@ full mixed-parity conjecture.
 
 [Mixed-parity residue proof and exact controls](GRID_MIXED_PARITY_BOUND.md).
 
+## Mixed directions on odd-by-odd rectangles
+
+For odd \(13\le A\le B\), write \(F=(AB+g(B))/2\),
+\(r_A=A\bmod3,\ r_B=B\bmod3\), and \(q=|T|+|M|-F\).
+Absorbing endpoint strips into the known exact width-11 region gives
+\[
+12q\le |M|+2A+2(r_A-r_B)-14,\qquad
+16q\le |M|+3A+2(r_A-r_B)-19.
+\]
+Both boundary corrections are independent of the longer length except
+its residue. A complementary bound has coefficient \(19/20\), and
+period-8 cuts and explicit omitted-seam rebates improve the candidate
+tests further. These statements do not settle coefficient one.
+
+[Both-odd endpoint absorption proof and exact controls](GRID_ODD_ENDPOINT_MERGE.md).
+
 ## Exact strips and structural obstructions
 
 For widths 8, 9, 10 and 11, exact transfer certificates establish
